@@ -1,0 +1,81 @@
+{% load static %}
+
+<div class="row">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h4 class="card-title">
+                    <i class="mdi mdi-shield-lock text-primary"></i>
+                    Security Policy & Terms of Use
+                </h4>
+            </div>
+            <div class="card-body">
+                <div class="alert alert-warning">
+                    <h5><i class="mdi mdi-alert"></i> Important Security Notice</h5>
+                    <p class="mb-0">
+                        <strong>DroidShield</strong> is strictly intended for use by authorized security researchers and developers 
+                        who have legal permission to test their own mobile applications.
+                    </p>
+                </div>
+
+                <div class="alert alert-danger">
+                    <h6><i class="mdi mdi-close-circle"></i> Unauthorized Use Prohibition</h6>
+                    <p class="mb-0">
+                        Testing applications you do not own or do not have explicit written permission to test is considered 
+                        illegal activity and may result in civil and/or criminal liability.
+                    </p>
+                </div>
+
+                <h5 class="mt-4">Terms of Use</h5>
+                <p>By using this platform, you acknowledge and agree that:</p>
+                
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="card border-success">
+                            <div class="card-body">
+                                <h6 class="card-title text-success">
+                                    <i class="mdi mdi-check-circle"></i> Your Responsibilities
+                                </h6>
+                                <ul class="list-unstyled">
+                                    <li><i class="mdi mdi-check text-success"></i> You are solely responsible for any misuse or unauthorized access</li>
+                                    <li><i class="mdi mdi-check text-success"></i> You agree to use DroidShield only for educational, research, or authorized security testing purposes</li>
+                                    <li><i class="mdi mdi-check text-success"></i> You will comply with all applicable laws and regulations</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <div class="card border-info">
+                            <div class="card-body">
+                                <h6 class="card-title text-info">
+                                    <i class="mdi mdi-information"></i> Platform Limitations
+                                </h6>
+                                <ul class="list-unstyled">
+                                    <li><i class="mdi mdi-alert text-info"></i> The platform and its developers bear no responsibility for any illegal activities</li>
+                                    <li><i class="mdi mdi-alert text-info"></i> All activities are logged for security purposes</li>
+                                    <li><i class="mdi mdi-alert text-info"></i> Suspicious behavior may lead to account suspension</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="alert alert-info mt-4">
+                    <h6><i class="mdi mdi-information"></i> Monitoring & Enforcement</h6>
+                    <p class="mb-0">
+                        <strong>Suspicious or abusive behavior will be logged and may lead to account suspension and reporting 
+                        to appropriate authorities.</strong> We reserve the right to monitor platform usage and take appropriate 
+                        action against violations of these terms.
+                    </p>
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="{% url 'core:index' %}" class="btn btn-primary">
+                        <i class="mdi mdi-arrow-left"></i> Back to Dashboard
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
